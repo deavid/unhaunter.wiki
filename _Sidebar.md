@@ -7,5 +7,3 @@
 * [Equipment](Equipment-Reference)
 * [Ghost Types](Ghost-Types)
 
-## Developer Notes
-* [Developer Notes](Developer-Notes)

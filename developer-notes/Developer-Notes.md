@@ -2,9 +2,9 @@
 
 This section contains information relevant to developers contributing to Unhaunter. It includes documentation on the codebase, architecture decisions, and future plans.
 
-## Feature Tracks
+## Milestones
 
-* [The Living Haunting](Dev-FT-The-Living-Haunting)
+* [v0.3 - Bring the Fun Back](Milestone-0.3:-Bring-The-Fun-Back)
 
 ## Roadmap
 
