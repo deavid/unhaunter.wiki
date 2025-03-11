@@ -5,7 +5,7 @@ This section contains information relevant to developers contributing to Unhaunt
 ## Milestones
 
 * [v0.3 - Bring the Fun Back](Milestone-0.3:-Bring-The-Fun-Back)
-* [v0.3 - Bring the Fun Back](Milestone-0.3:-Bring-The-Fun-Back)
+* [v0.3 - Bring the Fun Back](./Milestone-0.3:-Bring-The-Fun-Back)
 
 ## Roadmap
 
