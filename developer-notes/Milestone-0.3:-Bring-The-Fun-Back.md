@@ -24,7 +24,7 @@ enjoyable, and the new players seem to ramp up better. However:
 
 ## Not in Scope
 
-* Adding Replay Value
+* Adding Replay Value (Focus on adding content instead)
 * Multiplayer - of any kind
 * Procedural generation
 * Truck duty
@@ -32,102 +32,104 @@ enjoyable, and the new players seem to ramp up better. However:
 
 ## Design Concepts
 
-These are specific design ideas to help achieve the Milestone Objectives.
+These are specific design ideas to help achieve the Milestone Objectives. We
+group them by "Vision Track", which are general topics that work across milestones.
 
-* Dynamic Ghost Moods: The ghost's behavior is driven by distinct internal states (e.g., passive, curious, aggressive, fearful) that change over time. (VE: Ghostly Presence)
+**Vision Track: Haunted Environment**
 
-* Reactive Ghost AI: The ghost responds to player actions (noise, light, object manipulation, gear use) in a believable and consistent (but not perfectly predictable) way. (VE: Ghostly Presence, Player Agency)
+The location needs to be a "character" with its own moods and reactions. It needs to feel that the house it is aware of your presence.
 
-* Varied Ghost Behaviors: Different ghost types exhibit distinct behaviors, movement patterns, and event triggers, beyond just the evidence they leave. (VE: Ghostly Presence, Replay Value)
+**IMPORTANT: Every room, every corner you explore, needs to be interesting to watch, to go, to be afraid of looking.**
 
-* Dynamic Room States: Rooms change over time based on ghost activity, player actions, and the overall haunting state, reflecting the history and instability of the location. (VE: Environmental Storytelling, Player Agency)
+There's too much focus on the Ghost. It's the only dynamic thing, and it is the only focus - this has to change. The location itself has to be interesting and have focus on the gameplay.
 
-* Indirect Threats: The environment poses risks and challenges to the player beyond direct ghost attacks, requiring careful observation and resource management. (VE: Environmental Storytelling, Player Agency, Investigative Gameplay)
+*   **DC: Dynamic Room States:** Rooms change over time based on ghost activity, player actions, and the overall haunting state, reflecting the history and instability of the location.
+*   **DC: Environmental Storytelling Events:** The environment reveals clues about the haunting's history and the ghost's nature through dynamic changes and events.
+*   **DC: Dynamic Miasma:** The miasma behaves in a more dynamic and visually compelling way, responding to environmental changes and serving as an indicator of instability.
 
-* Environmental Storytelling Events: The environment reveals clues about the haunting's history and the ghost's nature through dynamic changes and events. (VE: Environmental Storytelling, Investigative Gameplay)
+**Vision Track: Lively Ghost**
 
-* Expanded Player Interaction: Players can interact with the environment in more ways than just opening doors and flipping switches, influencing the haunting and revealing hidden information. (VE: Player Agency, Environmental Storytelling)
+The ghost needs to react to what you, the player, do. It needs to feel that it is aware of your presence.
 
-* Enhanced Gear Utility: Gear items have expanded functionality, allowing players to probe the environment and gather more nuanced information. (VE: Player Agency, Investigative Gameplay)
+We are lacking a more alive ghost, a social ghost, a ghost with emotions, a ghost with interests. Not only playing against the ghost, but with the ghost.
 
-* Initial Hook Event: A specific, unsettling event occurs immediately upon entering the location to grab the player's attention and create a sense of unease. (VE: Sensory Immersion, Immediate Engagement)
+But moreover, as of v0.2.6 we don't really play "against" the ghost either, because the ghost also does not plan to go against us really. It lacks direction, intentionality.
 
-* Contextual Ghost Events: Paranormal events are tied to the specific contents and layout of rooms, making them feel more organic and less random. (VE: Ghostly Presence, Environmental Storytelling)
+The ghost probably needs to be a lot more motivated, to do something, to play the game like it means it. The ghost doesn't want to be "unhaunted", right? so their life depends on actually kicking the player off the location.
 
-* Enhanced Soundscape: The game utilizes a wider range of ambient sounds, sound effects, and potentially spatial audio to create a more immersive and unsettling atmosphere. (VE: Sensory Immersion, Atmospheric Tension)
+*   **DC: Better Ghost AI**: A more believable and challenging AI. Unclear how/what to do.
+*   **DC: Dynamic Ghost Moods:** The ghost's behavior is driven by distinct internal states (e.g., passive, curious, aggressive, fearful) that change over time.
+*   **DC: Contextual Ghost Events:** Paranormal events are tied to the specific contents and layout of rooms, making them feel more organic and less random.
+*   **DC: Additional Ghost Events:** i.e. Locking doors, Moving objects, Opening/Closing doors, Switching on/off lights, Visual Apparitions, Sound Events (whispers, footsteps, chimes, ...), ...
 
-* Refined Hiding Mechanic: The hiding mechanic is made more reliable, understandable, and strategically valuable, providing a way to avoid direct confrontation. (VE: Player Agency, Investigative Gameplay)
+**Vision Track: Player Agency**
 
-* Improved Evidence Presentation (Truck): The truck UI clearly presents evidence and its relationship to ghost types and gear, aiding in deduction. (VE: Investigative Gameplay, UI/UX - this is a new ad-hoc Vision Element)
+*   **DC: Reactive Ghost AI:** The ghost responds to player actions (noise, light, object manipulation, gear use) in a believable and consistent (but not perfectly predictable) way.
+    *   **DC: Player-Generated Noise Impact:** Player actions that create noise (footsteps, running, object manipulation, gear use) have a direct and understandable impact on the ghost and the environment.
+*   **DC: Expanded Player Interaction:** Players can interact with the environment in more ways than just opening doors and flipping switches, influencing the haunting and revealing hidden information.
+*   **DC: Refined Hiding Mechanic:** The hiding mechanic is made more reliable, understandable, and strategically valuable, providing a way to avoid direct confrontation.
 
-* Player-Generated Noise Impact: Player actions that create noise (footsteps, running, object manipulation, gear use) have a direct and understandable impact on the ghost and the environment. (VE: Player Agency, Ghostly Presence)
+**Vision Track: Progression**
 
-* Dynamic Miasma: The miasma behaves in a more dynamic and visually compelling way, responding to environmental changes and serving as an indicator of instability. (VE: Environmental Storytelling, Sensory Immersion)
+*   **DC: Achievements (Base):** Minor actions provide small rewards and feedback to encourage exploration and give the player positive reinforcement. Novice players should feel rewarded.
+*   **DC: Achievements (Advanced):** Experienced players should get motivation to get additional achievements.
+*   **DC: Secondary Game Loop:** There should be something else to do besides doing missions; map unlocks, world navigation, store/upgrades... something that the player can spend time on besides doing regular missions.
 
-* Positive Feedback System: Minor actions provide small rewards and feedback to encourage exploration and give the player positive reinforcement.
+**Vision Track: Field Overhaul**
+
+*   **DC: Enhanced Gear Utility:** Gear items have expanded functionality, allowing players to probe the environment and gather more nuanced information.
+
+**Vision Track: First Impressions**
+
+The first 60 seconds must grab the player.
+
+New players have lack of immediate feedback and lack of clear direction. They don't know what to do, and the game isn't giving them enough immediate sensory input to make them want to figure it out. There's no hook. Think of it like this: they drop into a dimly lit, empty-ish room. They WASD around a bit. Nothing happens. They press E on a door. Maybe it opens, maybe it doesn't. They see...another dimly lit, empty-ish room. They quit. They haven't seen a ghost, they haven't used any cool gear, they haven't felt anything. There's no immediate sense of danger, mystery, or reward. No clear "You should be doing this".
+
+
+*   **DC: Initial Hook Event:** A specific, unsettling event occurs immediately upon entering the location to grab the player's attention and create a sense of unease.
+  
+**Vision Track: Sound Landscape**
+
+*   **DC: Enhanced Soundscape:** The game utilizes a wider range of ambient sounds, sound effects, and potentially spatial audio to create a more immersive and unsettling atmosphere.
+
+**Vision Track: Near-misses**
+
+The haunting effects must feel meaningful, with consequences, not only eye-candy. The player has to be at risk. Real risk.
+
+Foreshadowing with visuals and specially sound.
+
+*   **DC: Indirect Threats:** The environment poses risks and challenges to the player beyond direct ghost attacks, requiring careful observation and resource management.
+    *   These could be somewhat ghost dependent
+
+**Vision Track: UI/UX**
+
+*   **DC: Improved Evidence Presentation (Truck):** The truck UI clearly presents evidence and its relationship to ghost types and gear, aiding in deduction.
+
+**Vision Track: Map Richness**
+
+*   **DC: External decor:** Decoration such as trees, grass, flowers and other stuff to make it more interesting to navigate.
+*   **DC: Decor animations:** Some of the sprites (interior, exterior) could be animated to give it a more lively effect.
+*   **DC: Additional maps** We need several new maps to add new content to the game.
+*   **DC: Fleeting Encounters:** Introduce very brief, non-lethal encounters that occur outside. These should be more about atmosphere and tension than direct challenge. (sounds or visual effects that work like ghost events but outside)
+*   **DC: External obstacles:** Obstacles (fallen branches, overgrown bushes) that prevent the player going in a straight line.
+
+**Vision Track: Replay Value**
+
+(this is to be removed)
+
+*   **DC: Varied Ghost Behaviors:** Different ghost types exhibit distinct behaviors, movement patterns, and event triggers, beyond just the evidence they leave.
+      * Maybe have some different behaviors and assign those to different groups of ghosts.
+      * If we have many many behaviors we could have 2 possible per ghost, and it's not guaranteed which one.
 
 
 
 
 
----
-
-Older notes:
-
-
-In this Milestone we aim to solve the above by doing the following concepts:
-
-* The location needs to be a "character" with its own moods and reactions.
-* The first 60 seconds must grab the player
-* The core loop is too predictable. No sense of progression beyond identifying the ghost.
-* The house and the ghost needs to react to what you, the player, do. It needs to feel that it is aware of your presence.
-* **IMPORTANT: Every room, every corner you explore, needs to be interesting to watch, to go, to be afraid of looking.**
-* Going around the house (from the outside) could be more interesting on itself.
-* The haunting effects must feel meaningful, with consequences, not only eye-candy. The player has to be at risk. Real risk. 
-
-Most of this goes along with the concept of **Near Misses**. Filling the location with dangerous stuff.
-
-Also the **Sound Landscape** is important, that these dangers are foreshadowed with sound. Visual foreshadowing is also needed too.
-
----
-
-Some of the problems:
-
-> The only thing that does stuff is the ghost, and the ghost only moves around and sometimes gets angry. Sure, at high difficulty there are interesting mechanics, but it's too much focus on the ghost. Is "the ghost this, the ghost that, where's the ghost". It's like being in a chess game where the computer only moves the queen, the other pieces are static and we only have the king.
-> 
-> The rooms, although they're filled with sprites of stuff, they feel empty, decoration. We go and check for the breach, for the ghost, for haunted items... but in general, they feel devoid of life themselves. They feel... meaningless. Just an obstacle: We have more rooms that you need to check.
-> 
-> The ghost, I cannot do much stuff with it. Spamming I don't know how many different gear items at the same time, collecting the evidence and speedrunning the exorcism. Kinda like... I dunno... lacking a more alive ghost? a social ghost? A ghost with emotions? A ghost with interests? like, not only playing against the ghost, but with the ghost.
->
-> But moreover, we don't really play "against" the ghost either, because the ghost also does not plan to go against us really. It's against the ghost in the same way someone fights against a storm, and maybe the storm has more to it than the ghost.
->
->
-> 1) Making rooms more interesting even if empty, making the location interesting to explore besides one ghost. 
-> 2) Being able to interact with the ghost, to influence it, would be nice. We have a way already, the haunted objects, but maybe this is something that could be a Feature Track, some coarse idea to keep and follow over time, not a few ideas sparse here and there. 
-> 3) The ghost probably needs to be a lot more motivated, to do something, to play the game like it means it. The ghost doesn't want to be "unhaunted", right? so their life depends on actually kicking the player off the location.
-
-For new players:
-
-> Lack of immediate feedback and lack of clear direction. They don't know what to do, and the game isn't giving them enough immediate sensory input to make them want to figure it out. There's no hook. Think of it like this: they drop into a dimly lit, empty-ish room. They WASD around a bit. Nothing happens. They press E on a door. Maybe it opens, maybe it doesn't. They see...another dimly lit, empty-ish room. They quit. They haven't seen a ghost, they haven't used any cool gear, they haven't felt anything. There's no immediate sense of danger, mystery, or reward. No clear "You should be doing this".
 
 ---
 
 ### Some ideas:
 
-* Different Ghost behavior
-  * Maybe have some different behaviors and assign those to different groups of ghosts.
-  * If we have many many behaviors we could have 2 possible per ghost, and it's not guaranteed which one.
-  * Is this really needed for v0.3? Is it doable?
-* Better Ghost AI
-  * A more believable and challenging AI.
-  * Unclear how/what to do.
-* More Ghost Events
-  * Locking doors
-  * Moving objects
-  * On Ghost position: Opening/Closing doors, Switching on/off lights.
-  * Visual Apparitions
-  * Sound Events (whispers, footsteps, chimes, ...)
-* Ghost Events tied to environment (what is in the room)
 * Gear Mechanics:
   * Tracking better the ghost and the haunted objects.
   * Better Spirit Box: Ask questions, get answers.
@@ -165,7 +167,7 @@ For new players:
   * Miasma Tweak: When opening the front door for the first time, the Miasma should go out like crazy. This should be just for the first opening, and it shouldn't empty the location.
     * Compute the pressure gradient from all rooms to all external open doors to set the overal miasma path.
   * Some near-misses could be about risking losing lots of sanity, maybe not health (or almost no health drain), and then with low sanity we bring up bigger paranormal threats. Then it would be paramount to keep the character sane.
-  * Rewards system/Archievements that gives experience points to the player for doing small things.
+  * Rewards system/Achievements that gives experience points to the player for doing small things.
     * New players will receive positive feedback for doing the right stuff.
     * This also will give experienced players more to do if they have an Archievements page and see stuff that's not complete.
   * Experience points will need to be persisted.
