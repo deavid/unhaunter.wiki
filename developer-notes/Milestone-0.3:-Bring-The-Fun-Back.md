@@ -35,7 +35,7 @@ enjoyable, and the new players seem to ramp up better. However:
 These are specific design ideas to help achieve the Milestone Objectives. We
 group them by "Vision Track", which are general topics that work across milestones.
 
-**Vision Track: Haunted Environment**
+### Vision Track: Haunted Environment**
 
 The location needs to be a "character" with its own moods and reactions. It needs to feel that the house it is aware of your presence.
 
@@ -47,7 +47,7 @@ There's too much focus on the Ghost. It's the only dynamic thing, and it is the 
 *   **DC: Environmental Storytelling Events:** The environment reveals clues about the haunting's history and the ghost's nature through dynamic changes and events.
 *   **DC: Dynamic Miasma:** The miasma behaves in a more dynamic and visually compelling way, responding to environmental changes and serving as an indicator of instability.
 
-**Vision Track: Lively Ghost**
+### Vision Track: Lively Ghost**
 
 The ghost needs to react to what you, the player, do. It needs to feel that it is aware of your presence.
 
@@ -62,24 +62,24 @@ The ghost probably needs to be a lot more motivated, to do something, to play th
 *   **DC: Contextual Ghost Events:** Paranormal events are tied to the specific contents and layout of rooms, making them feel more organic and less random.
 *   **DC: Additional Ghost Events:** i.e. Locking doors, Moving objects, Opening/Closing doors, Switching on/off lights, Visual Apparitions, Sound Events (whispers, footsteps, chimes, ...), ...
 
-**Vision Track: Player Agency**
+### Vision Track: Player Agency**
 
 *   **DC: Reactive Ghost AI:** The ghost responds to player actions (noise, light, object manipulation, gear use) in a believable and consistent (but not perfectly predictable) way.
     *   **DC: Player-Generated Noise Impact:** Player actions that create noise (footsteps, running, object manipulation, gear use) have a direct and understandable impact on the ghost and the environment.
 *   **DC: Expanded Player Interaction:** Players can interact with the environment in more ways than just opening doors and flipping switches, influencing the haunting and revealing hidden information.
 *   **DC: Refined Hiding Mechanic:** The hiding mechanic is made more reliable, understandable, and strategically valuable, providing a way to avoid direct confrontation.
 
-**Vision Track: Progression**
+### Vision Track: Progression**
 
 *   **DC: Achievements (Base):** Minor actions provide small rewards and feedback to encourage exploration and give the player positive reinforcement. Novice players should feel rewarded.
 *   **DC: Achievements (Advanced):** Experienced players should get motivation to get additional achievements.
 *   **DC: Secondary Game Loop:** There should be something else to do besides doing missions; map unlocks, world navigation, store/upgrades... something that the player can spend time on besides doing regular missions.
 
-**Vision Track: Field Overhaul**
+### Vision Track: Field Overhaul**
 
 *   **DC: Enhanced Gear Utility:** Gear items have expanded functionality, allowing players to probe the environment and gather more nuanced information.
 
-**Vision Track: First Impressions**
+### Vision Track: First Impressions**
 
 The first 60 seconds must grab the player.
 
@@ -88,11 +88,11 @@ New players have lack of immediate feedback and lack of clear direction. They do
 
 *   **DC: Initial Hook Event:** A specific, unsettling event occurs immediately upon entering the location to grab the player's attention and create a sense of unease.
   
-**Vision Track: Sound Landscape**
+### Vision Track: Sound Landscape**
 
 *   **DC: Enhanced Soundscape:** The game utilizes a wider range of ambient sounds, sound effects, and potentially spatial audio to create a more immersive and unsettling atmosphere.
 
-**Vision Track: Near-misses**
+### Vision Track: Near-misses**
 
 The haunting effects must feel meaningful, with consequences, not only eye-candy. The player has to be at risk. Real risk.
 
@@ -101,11 +101,11 @@ Foreshadowing with visuals and specially sound.
 *   **DC: Indirect Threats:** The environment poses risks and challenges to the player beyond direct ghost attacks, requiring careful observation and resource management.
     *   These could be somewhat ghost dependent
 
-**Vision Track: UI/UX**
+### Vision Track: UI/UX**
 
 *   **DC: Improved Evidence Presentation (Truck):** The truck UI clearly presents evidence and its relationship to ghost types and gear, aiding in deduction.
 
-**Vision Track: Map Richness**
+### Vision Track: Map Richness**
 
 *   **DC: External decor:** Decoration such as trees, grass, flowers and other stuff to make it more interesting to navigate.
 *   **DC: Decor animations:** Some of the sprites (interior, exterior) could be animated to give it a more lively effect.
@@ -113,7 +113,7 @@ Foreshadowing with visuals and specially sound.
 *   **DC: Fleeting Encounters:** Introduce very brief, non-lethal encounters that occur outside. These should be more about atmosphere and tension than direct challenge. (sounds or visual effects that work like ghost events but outside)
 *   **DC: External obstacles:** Obstacles (fallen branches, overgrown bushes) that prevent the player going in a straight line.
 
-**Vision Track: Replay Value**
+### Vision Track: Replay Value**
 
 (this is to be removed)
 
