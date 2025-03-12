@@ -1,5 +1,3 @@
-# Developer Notes
-
 This section contains information relevant to developers contributing to Unhaunter. It includes documentation on the codebase, architecture decisions, and future plans.
 
 ## Milestones
@@ -12,8 +10,11 @@ The Tracks will likely extend beyond the scope of the Objective. When a Mileston
 has the Objectives met at a basic level, we can close the Milestone and that signals
 a new major/minor release version number.
 
-* [Milestone v0.3 - Bring the Fun Back](https://github.com/deavid/unhaunter/milestone/2)
-  * [Objective v0.3: Bring the Fun Back](Objective-0.3%3A-Bring-The-Fun-Back)
+* [Milestone v0.3: Bring the Fun Back](Milestone-0.3%3A-Bring-The-Fun-Back)
+* [Milestone v0.4: ??](https://github.com/deavid/unhaunter/milestone/1)
+* [Milestone v0.5: ??](https://github.com/deavid/unhaunter/milestone/4)
+* [Milestone v0.6: ??](https://github.com/deavid/unhaunter/milestone/5)
+* [Milestone X: Endless Possibilities](Milestone-X%3A-Endless-Possibilities)
 
 TODO: Probably I should put this into folders per milestone version, and name
   the objectives as "v0.3 Objective A". Also, the Milestone should probably have a
