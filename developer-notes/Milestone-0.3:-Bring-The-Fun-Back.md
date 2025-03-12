@@ -21,6 +21,7 @@ enjoyable, and the new players seem to ramp up better. However:
 
 * Motivate and Guide new players to explore Unhaunter
 * Add additional gameplay to cover up to 6 hours
+* Make every room and hallway stimulating
 
 ## Not in Scope
 
