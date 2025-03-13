@@ -1,7 +1,7 @@
 _Written for enhancing Unhaunter v0.2.6_
 
 [Milestone v0.3 - Bring the Fun Back](https://github.com/deavid/unhaunter/milestone/2)
-marks the blocker to declare the v0.3.0 release.
+marks the vision and direction for the v0.3.X releases.
 
 ## Background
 
@@ -21,10 +21,10 @@ enjoyable, and the new players seem to ramp up better. However:
 
 * Motivate and Guide new players to explore Unhaunter
 * Add additional gameplay to cover up to 6 hours
+* Adding Replay Value
 
 ## Not in Scope
 
-* Adding Replay Value (Focus on adding content instead)
 * Multiplayer - of any kind
 * Procedural generation
 * Truck duty
@@ -34,6 +34,38 @@ enjoyable, and the new players seem to ramp up better. However:
 
 These are specific design ideas to help achieve the Milestone Objectives. We
 group them by "Vision Track", which are general topics that work across milestones.
+
+---
+
+### Vision Track: Onboarding
+
+New players have lack of immediate feedback and lack of clear direction. They don't know what to do, and the game isn't giving them enough immediate sensory input to make them want to figure it out.
+There's no hook. There's no immediate sense of danger, mystery, or reward. No clear "You should be doing this".
+
+The first 60 seconds must grab the player.
+
+
+*   **DC: Initial Hook Event:** A specific, unsettling event occurs immediately upon entering the location to grab the player's attention and create a sense of unease.
+* Organic/emerging onboarding for new players, for example by giving them cues via sounds on where to go - maybe other ways are needed too, but this needs to be detailed more.
+
+
+### Vision Track: Map Richness
+
+*   **DC: Decor animations:** Some of the sprites (interior, exterior) could be animated to give it a more lively effect.
+*   **DC: Additional maps:** We need several new maps to add new content to the game, at least have a total of 6 maps.
+*   **DC: External decor:** Decoration such as trees, grass, flowers and other stuff to make it more interesting to navigate.
+*   **DC: External Encounters:** Introduce very brief, non-lethal encounters that occur outside. These should be more about atmosphere and tension than direct challenge. (sounds or visual effects that work like ghost events but outside)
+*   **DC: External obstacles:** Obstacles (fallen branches, overgrown bushes) that prevent the player going in a straight line.
+*   **DC: Stairs, levels:** Have the possibility of going up and down stairs.
+
+### Vision Track: UI/UX
+
+*   **DC: Improved Evidence Presentation (Truck):** The truck UI clearly presents evidence and its relationship to ghost types and gear, aiding in deduction.
+    * It is unclear what evidence a ghost has. The UI disables the buttons that won't filter, and that prevents the player from knowing if the correct state is "set" or "unset".
+    * The player needs a way to read in the UI what evidence a ghost is supposed to have, maybe when clicking the ghost.
+    * It is not clear what evidence is tied to what gear in the UI.
+
+---
 
 ### Vision Track: Haunted Environment
 
@@ -46,6 +78,13 @@ There's too much focus on the Ghost. It's the only dynamic thing, and it is the 
 *   **DC: Dynamic Room States:** Rooms change over time based on ghost activity, player actions, and the overall haunting state, reflecting the history and instability of the location.
 *   **DC: Environmental Storytelling Events:** The environment reveals clues about the haunting's history and the ghost's nature through dynamic changes and events.
 *   **DC: Dynamic Miasma:** The miasma behaves in a more dynamic and visually compelling way, responding to environmental changes and serving as an indicator of instability.
+  * Miasma events (unnatural movement of the miasma in particular moments of time/space)   
+  * Miasma Tweak: When opening the front door for the first time, the Miasma should go out like crazy. This should be just for the first opening, and it shouldn't empty the location.
+    * Compute the pressure gradient from all rooms to all external open doors to set the overal miasma path.
+
+* Locked doors and keys
+* Borked lights that don't work well. Or maybe they do work 1 minute and they fail next minute.
+* A Trail or blood stain in the ground that is guaranteed to be in the shortest path between the ghost room and the main entrance. (Requires to know which is the main entrance, probably from where the van entry is)
 
 ### Vision Track: Lively Ghost
 
@@ -58,39 +97,18 @@ But moreover, as of v0.2.6 we don't really play "against" the ghost either, beca
 The ghost probably needs to be a lot more motivated, to do something, to play the game like it means it. The ghost doesn't want to be "unhaunted", right? so their life depends on actually kicking the player off the location.
 
 *   **DC: Better Ghost AI**: A more believable and challenging AI. Unclear how/what to do.
+*   **DC: Varied Ghost Behaviors:** Different ghost types exhibit distinct behaviors, movement patterns, and event triggers, beyond just the evidence they leave.
+      * Maybe have some different behaviors and assign those to different groups of ghosts.
+      * If we have many many behaviors we could have 2 possible per ghost, and it's not guaranteed which one.   
 *   **DC: Dynamic Ghost Moods:** The ghost's behavior is driven by distinct internal states (e.g., passive, curious, aggressive, fearful) that change over time.
 *   **DC: Contextual Ghost Events:** Paranormal events are tied to the specific contents and layout of rooms, making them feel more organic and less random.
 *   **DC: Additional Ghost Events:** i.e. Locking doors, Moving objects, Opening/Closing doors, Switching on/off lights, Visual Apparitions, Sound Events (whispers, footsteps, chimes, ...), ...
-
-### Vision Track: Player Agency
-
 *   **DC: Reactive Ghost AI:** The ghost responds to player actions (noise, light, object manipulation, gear use) in a believable and consistent (but not perfectly predictable) way.
     *   **DC: Player-Generated Noise Impact:** Player actions that create noise (footsteps, running, object manipulation, gear use) have a direct and understandable impact on the ghost and the environment.
-*   **DC: Expanded Player Interaction:** Players can interact with the environment in more ways than just opening doors and flipping switches, influencing the haunting and revealing hidden information.
-*   **DC: Refined Hiding Mechanic:** The hiding mechanic is made more reliable, understandable, and strategically valuable, providing a way to avoid direct confrontation.
-
-### Vision Track: Progression
-
-*   **DC: Achievements (Base):** Minor actions provide small rewards and feedback to encourage exploration and give the player positive reinforcement. Novice players should feel rewarded.
-*   **DC: Achievements (Advanced):** Experienced players should get motivation to get additional achievements.
-*   **DC: Secondary Game Loop:** There should be something else to do besides doing missions; map unlocks, world navigation, store/upgrades... something that the player can spend time on besides doing regular missions.
-
-### Vision Track: Field Overhaul
-
-*   **DC: Enhanced Gear Utility:** Gear items have expanded functionality, allowing players to probe the environment and gather more nuanced information.
-
-### Vision Track: First Impressions
-
-The first 60 seconds must grab the player.
-
-New players have lack of immediate feedback and lack of clear direction. They don't know what to do, and the game isn't giving them enough immediate sensory input to make them want to figure it out. There's no hook. Think of it like this: they drop into a dimly lit, empty-ish room. They WASD around a bit. Nothing happens. They press E on a door. Maybe it opens, maybe it doesn't. They see...another dimly lit, empty-ish room. They quit. They haven't seen a ghost, they haven't used any cool gear, they haven't felt anything. There's no immediate sense of danger, mystery, or reward. No clear "You should be doing this".
-
-
-*   **DC: Initial Hook Event:** A specific, unsettling event occurs immediately upon entering the location to grab the player's attention and create a sense of unease.
+  * Interacting with the environment (doors, lights, etc) agitates the ghost
   
-### Vision Track: Sound Landscape
-
-*   **DC: Enhanced Soundscape:** The game utilizes a wider range of ambient sounds, sound effects, and potentially spatial audio to create a more immersive and unsettling atmosphere.
+* Event where a random room light is turned on with a weird color (purple, green, red), and the player must find the room and reset the switch to turn it white again. The ghost might get more rage than usual during the period.
+* Locking ghost evidence in some cases/periods (no evidences are shown); for example, it might be random at times. Or based on other stuff, like red room.
 
 ### Vision Track: Near-misses
 
@@ -101,26 +119,78 @@ Foreshadowing with visuals and specially sound.
 *   **DC: Indirect Threats:** The environment poses risks and challenges to the player beyond direct ghost attacks, requiring careful observation and resource management.
     *   These could be somewhat ghost dependent
 
-### Vision Track: UI/UX
+* Closing escape routes and locking the doors for some period so the player cannot escape
+* Some near-misses could be about risking losing lots of sanity, maybe not health (or almost no health drain), and then with low sanity we bring up bigger paranormal threats. Then it would be paramount to keep the character sane.
 
-*   **DC: Improved Evidence Presentation (Truck):** The truck UI clearly presents evidence and its relationship to ghost types and gear, aiding in deduction.
+### Vision Track: Player Agency
 
-### Vision Track: Map Richness
+*   **DC: Expanded Player Interaction:** Players can interact with the environment in more ways than just opening doors and flipping switches, influencing the haunting and revealing hidden information.
+*   **DC: Refined Hiding Mechanic:** The hiding mechanic is made more reliable, understandable, and strategically valuable, providing a way to avoid direct confrontation.
+* Hiding Mechanic:
+  * Currently no one uses this, not even me. Why?
+  * How can we make this a core mechanic?
+  * Give more bonifications for hiding.
+  * Maybe have the ghost have a "searching mode" different from a "hunting one". (i.e. Metal Gear Solid with the Red-Yellow indicator). Ideally, have a distinct feedback for "the ghost has found me" that clues the player to exit hiding and run.
+* How an expert player can "control" the ghost? How can they manipulate what the ghost, the location do?
 
-*   **DC: External decor:** Decoration such as trees, grass, flowers and other stuff to make it more interesting to navigate.
-*   **DC: Decor animations:** Some of the sprites (interior, exterior) could be animated to give it a more lively effect.
-*   **DC: Additional maps** We need several new maps to add new content to the game.
-*   **DC: Fleeting Encounters:** Introduce very brief, non-lethal encounters that occur outside. These should be more about atmosphere and tension than direct challenge. (sounds or visual effects that work like ghost events but outside)
-*   **DC: External obstacles:** Obstacles (fallen branches, overgrown bushes) that prevent the player going in a straight line.
+---
 
-### Vision Track: Replay Value
+### Vision Track: Sound Landscape
 
-(this is to be removed)
+*   **DC: Enhanced Soundscape:** The game utilizes a wider range of ambient sounds, sound effects, and potentially spatial audio to create a more immersive and unsettling atmosphere.
 
-*   **DC: Varied Ghost Behaviors:** Different ghost types exhibit distinct behaviors, movement patterns, and event triggers, beyond just the evidence they leave.
-      * Maybe have some different behaviors and assign those to different groups of ghosts.
-      * If we have many many behaviors we could have 2 possible per ghost, and it's not guaranteed which one.
+* Player Footsteps (per floor type?)
+* House sounds (faucet dripping water, door creaks, etc)
+* Player actions: Grab, Drop, Cycle Gear, Swap Hands.
+* Player states: Tired after sprint, Hurt (besides health, short sound).
+* Truck UI: Click, Hover, Grab Gear, Return Gear, Craft Repellent, Exit Truck, End Mission.
+* Main Menu UI: Move, Select, Game Start. Manual flip page.
+* Ambient sound per room/zone?
+* The player making noises that might disturb the ghost - this hasn't been explored yet. Footsteps, running, activating noisy devices... and making the environment react to that noise.
+* Sounds for the Miasma moving fast, or just for the first door opening.
+* Do we want to try some spatial audio?
+* Visualize sound travelling: Effects on the tiles for propagation, or the Miasma moving up and down - wave-like. To see where the audio comes from.
 
+---
+
+### Vision Track: Support Items
+
+  * **DC: Quartz reacts visually:** Make it glow red or something when it's interacting.
+  * **DC: Sage Cleansing:** Cleanse the room for the ghost, make it avoid it. Make the ghost react actively when smoked.
+  * **DC: Useful Salt:** Think ways of making Salt more useful.
+  * **DC: Ghost Confining:** Can we restrict ghost movement? Exiting a room (confining)? Prevent it from going through walls?
+  * Batteries drain faster under miasma/EMI or events. Equipment gets damaged permanently/temporarily.
+
+### Vision Track: Field Overhaul
+
+Gear Mechanics, simulation data.
+
+*   **DC: Enhanced Gear Tracking:** Gear items have expanded functionality, allowing players to probe the environment and gather more nuanced information. Tracking better the ghost and the haunted objects.
+*   **DC: Spirit Box Range:** Add range to the Spirit Box to prevent getting answers from anywhere on the map.
+*   **DC: Chatty Spirit Box:** Ask questions, get answers.
+*   **DC: Field Visualizators:** Thermal view, EMF view, Sound view. For people to start understanding the system more visually. 
+
+---
+
+### Vision Track: Progression
+
+*   **DC: Secondary Game Loop:** There should be something else to do besides doing missions; map unlocks, world navigation, store/upgrades... something that the player can spend time on besides doing regular missions.
+
+### Vision Track: Progression > Achievements
+
+  * Rewards system/Achievements that gives experience points to the player for doing small things.
+    * New players will receive positive feedback for doing the right stuff.
+    * This also will give experienced players more to do if they have an Archievements page and see stuff that's not complete.
+
+*   **DC: Achievements (Base):** Minor actions provide small rewards and feedback to encourage exploration and give the player positive reinforcement. Novice players should feel rewarded.
+*   **DC: Achievements (Advanced):** Experienced players should get motivation to get additional achievements.
+
+### Vision Track: Progression > Experience System
+  
+  * Experience points will need to be persisted.
+  * Highscores per map for best time, best score.
+  * Achievements should give XP.
+  * What uses can we give to the XP? What does the player do with it? Why does it want more XP?
 
 
 
@@ -128,59 +198,15 @@ Foreshadowing with visuals and specially sound.
 
 ---
 
-### Some ideas:
+### Main Questions:
 
-* Gear Mechanics:
-  * Tracking better the ghost and the haunted objects.
-  * Better Spirit Box: Ask questions, get answers.
-  * Do we want "field visualizators"? i.e. a Thermal view that shows gradients of temperature. For people to start understanding the system more visually.
-* Support Items:
-  * Quartz: Make it glow red or something when it's interacting.
-  * Sage: Cleanse the room for the ghost, make it avoid it. Make the ghost react actively when smoked.
-  * Salt: Could it be more useful? How?
-  * Can we restrict ghost movement? Exiting a room (confining)? Prevent it from going through walls?
-* Ensure we have at least 6 hours of gameplay. Currently we have 2 hours.
-  * Add more maps, at least 3 more.
-  * What other ways we can add more content, more play time?
-* Sound Design
-  * Player Footsteps (per floor type?)
-  * House sounds (faucet dripping water, door creaks, etc)
-  * Player actions: Grab, Drop, Cycle Gear, Swap Hands.
-  * Player states: Tired after sprint, Hurt (besides health, short sound).
-  * Truck UI: Click, Hover, Grab Gear, Return Gear, Craft Repellent, Exit Truck, End Mission.
-  * Main Menu UI: Move, Select, Game Start. Manual flip page.
-  * Ambient sound per room/zone?
-  * The player making noises that might disturb the ghost - this hasn't been explored yet. Footsteps, running, activating noisy devices... and making the environment react to that noise.
-  * Sounds for the Miasma moving fast, or just for the first door opening.
-  * Do we want to try some spatial audio?
-* Hiding Mechanic:
-  * Currently no one uses this, not even me. Why?
-  * How can we make this a core mechanic?
-  * Give more bonifications for hiding.
-  * Maybe have the ghost have a "searching mode" different from a "hunting one". (i.e. Metal Gear Solid with the Red-Yellow indicator). Ideally, have a distinct feedback for "the ghost has found me" that clues the player to exit hiding and run.
-* Truck Evidence:
-  * It is unclear what evidence a ghost has. The UI disables the buttons that won't filter, and that prevents the player from knowing if the correct state is "set" or "unset".
-  * The player needs a way to read in the UI what evidence a ghost is supposed to have, maybe when clicking the ghost.
-  * It is not clear what evidence is tied to what gear in the UI.
-* Other / Unclassified:
-  * Closing escape routes and locking the doors for some period so the player cannot escape
-  * Miasma Tweak: When opening the front door for the first time, the Miasma should go out like crazy. This should be just for the first opening, and it shouldn't empty the location.
-    * Compute the pressure gradient from all rooms to all external open doors to set the overal miasma path.
-  * Some near-misses could be about risking losing lots of sanity, maybe not health (or almost no health drain), and then with low sanity we bring up bigger paranormal threats. Then it would be paramount to keep the character sane.
-  * Rewards system/Achievements that gives experience points to the player for doing small things.
-    * New players will receive positive feedback for doing the right stuff.
-    * This also will give experienced players more to do if they have an Archievements page and see stuff that's not complete.
-  * Experience points will need to be persisted.
-  * Highscores per map for best time, best score.
-  * Organic/emerging onboarding for new players, for example by giving them cues via sounds on where to go - maybe other ways are needed too, but this needs to be detailed more.
-  * Batteries drain faster under miasma/EMI or events. Equipment gets damaged permanently/temporarily.
-  * Locked doors and keys
-  * Borked lights that don't work well. Or maybe they do work 1 minute and they fail next minute.
-  * Interacting with the environment (doors, lights, etc) agitates the ghost
-  * A Trail or blood stain in the ground that is guaranteed to be in the shortest path between the ghost room and the main entrance. (Requires to know which is the main entrance, probably from where the van entry is)
-  * Miasma events (unnatural movement of the miasma in particular moments of time/space)
+* What ideas do enhance player Onboarding?
+* What ideas do add content, gameplay time?
+* What ideas do add replay value?
 
-Topics:
+
+### Topics:
+
 * Gameplay Depth, Emergent Gameplay
   * Skill-Based Gameplay (Mastery and Agency)
 
@@ -193,8 +219,7 @@ Topics:
 
 * Atmospheric Tension and Release (The Horror Cycle)
 
-* Immediate Engagement
-  * Cold Opening  
+* Immediate Engagement, Cold Opening  
 
 * Indirect Threats
   * Environmental Hazards
@@ -209,32 +234,32 @@ Topics:
 
 ### Current Feature Tracks defined previously in GitHub:
 
-* Better Documentation
+* Better Documentation:
   Community Contrib - keep the documentation clear, for consumption for humans and AI.
 
-* Mechanics
+* Mechanics:
   General track for mechanics of the game
 
-* Near-miss enhancement
+* Near-miss enhancement:
   Make the game thrilling to play
 
-* Sound landscape
+* Sound landscape:
   Immerse the player with a good sound atmosphere
 
-* Maps
+* Maps:
   More and better maps
 
-* UI/UX Improvement
+* UI/UX Improvement:
   User eXperience - UI and interface rework to make the game easier and more intuitive to use
 
-* XP System
+* XP System:
   Experience points for the player to carry between games
 
-* Multiplayer
+* Multiplayer:
   Support for Internet Multiplayer
 
-* Deferred
+* Deferred:
   For all stuff that won't be worked on the near term.
 
-* The Living Haunting
+* The Living Haunting:
   The location and the ghost as a single haunting
