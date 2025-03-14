@@ -1,6 +1,6 @@
-__Date: 2024-05-18__
-__Context: An idea to add a bit more flavor on the investigation and to test if Machine Learning or similar approaches could be useful to construct a dynamic conversation__
-__State: Abandoned for the time being. Integration is too far away and I don't have a clear idea on how exactly would this fit Unhaunter___
+* *Date: 2024-05-18*
+* *Context: An idea to add a bit more flavor on the investigation and to test if Machine Learning or similar approaches could be useful to construct a dynamic conversation*
+* *State: Abandoned for the time being. Integration is too far away and I don't have a clear idea on how exactly would this fit Unhaunter*
 
 **I. Introduction**
 
