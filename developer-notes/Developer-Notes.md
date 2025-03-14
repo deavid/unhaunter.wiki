@@ -1,5 +1,9 @@
 This section contains information relevant to developers contributing to Unhaunter. It includes documentation on the codebase, architecture decisions, and future plans.
 
+## Objectives
+
+* [Development Objectives](Unhaunter-development-objectives)
+
 ## Milestones
 
 For each Milestone, we define its main Objectives, a motto of which will drive and
@@ -27,5 +31,15 @@ TODO: Probably I should put this into folders per milestone version, and name
 TBD
 
 ## TODO
+
+* Check [WebAssembly multithreading tracking issue #4078](https://github.com/bevyengine/bevy/issues/4078):
+  This seems the main issue to bring multi-thread to WASM. As of May 2025, it
+  seems that this is still several years away.
+* Check [Bevy Async Task Crate](https://crates.io/crates/bevy-async-task): This seems
+  to be adding some kind of concurrency for WASM too, but it is unclear that this
+  would actually spin up new threads in WASM. This is interesting for the heavy
+  systems of Unhaunter that compute simulations. The main limitation is that
+  the communication Task<->Bevy seems to happen only at spawn time, with data
+  copying where needed, and at the end of the task it returns the result.
 
 TBD
