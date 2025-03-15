@@ -43,3 +43,7 @@ TBD
   copying where needed, and at the end of the task it returns the result.
 
 TBD
+
+## Other
+
+* [Very Long Term Ideas ‐ Wishful thinking](Very-Long-Term-Ideas-‐-Wishful-thinking)
