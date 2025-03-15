@@ -5,6 +5,12 @@ marks the vision and direction for the v0.3.X releases.
 
 ## Background
 
+Unhaunter is a 2D isometric paranormal investigation game where you explore
+haunted locations, gather evidence, and try to banish restless spirits.
+
+Focused on survival, exploration, and simulation: We don't script
+events, we avoid purely random chances, instead we simulate entire systems.
+
 Rushing for a Minimal Viable Product for Unhaunter, to release something that
 was playable ASAP did strip the fun out of the game. The game, while playable,
 was not particularly interesting to play in v0.1.9, and early playtesting with
@@ -35,6 +41,9 @@ enjoyable, and the new players seem to ramp up better. However:
 
 These are broad topics and ideas organized by Objective.
 
+(Critical/High/Medium/Low/Out of Scope) - These indicate how well it aligns with
+the Milestone Focus.
+
 ---
 
 ### Objective: Player Accessibility
@@ -48,30 +57,31 @@ ghost identification.
 *Features designed to grab the player's attention right from the start of a mission.*
 
 **Implementation Ideas:**
-- Implement miasma burst effect with pressure effect when opening the front door for the first time
-- Create visual attention-grabbers that direct players toward investigation points
-- Add compelling sound cues that encourage exploration
-- Develop visual trails for players to follow during early gameplay
+- (Low) Implement miasma burst effect with pressure effect when opening the front door for the first time
+- (Critical) Create visual attention-grabbers that direct players toward investigation points
+- (High) Add compelling sound cues that encourage exploration
+- (High) Develop visual trails for players to follow during early gameplay
 
 #### Design Concept: Player Guidance
 *Features that suggest next steps to help players progress through basic mechanics.*
 
 **Implementation Ideas:**
-- Create contextual reminder system for flashlight use in dark areas
-- Implement trail/clue system that guides players to points of interest
-- Add gear-specific suggestions for different investigation scenarios
-- Develop hint system for evidence gathering and ghost identification
-- Implement progressive tutorials for core gameplay mechanics
+- (High) Create contextual reminder system for flashlight use in dark areas
+- (High) Implement trail/clue system that guides players to points of interest
+  Add blood/ectoplasm trails leading to ghost locations
+- (High) Add gear-specific suggestions for different investigation scenarios
+- (High) Develop hint system for evidence gathering and ghost identification
+- (Critical) Implement progressive tutorials for core gameplay mechanics
 
 #### Design Concept: Intuitive Evidence UI
 *Truck UI improvements to make ghost evidence relationships clearer and more understandable.*
 
 **Implementation Ideas:**
-- Redesign evidence display to clarify ghost-evidence relationships
-- Add detailed ghost information panel accessible by clicking ghost names
-- Create visual connections between evidence types and corresponding gear
-- Implement tooltips explaining evidence gathering methods
-- Redesign button states to clearly indicate evidence status (set/unset when locked)
+- (Critical) Redesign evidence display to clarify ghost-evidence relationships
+- (High) Add detailed ghost information panel accessible by clicking ghost names
+- (High) Create visual connections between evidence types and corresponding gear
+- (High) Implement tooltips explaining evidence gathering methods
+- (High) Redesign button states to clearly indicate evidence status (set/unset when locked)
 
 ### Objective: Additional Content
 
@@ -83,31 +93,30 @@ limited, and visual styles lack diversity.
 *Increase the number and variety of playable locations.*
 
 **Implementation Ideas:**
-- Complete School 1 map by adding effective hiding places in hallways
-- Create 3 new unique location maps with distinct layouts
-- Add varied difficulty levels across maps
-- Implement map-specific ghost behavior patterns
-- Add multi-level maps with functional stairs for vertical exploration
+- (Medium) Complete School 1 map by adding effective hiding places in hallways
+- (Critical) Create 3 new unique location maps with distinct layouts
+- (Out of Scope) Add varied difficulty levels across maps
+- (Low) Implement map-specific ghost behavior patterns
+- (High) Add multi-level maps with functional stairs for vertical exploration
 
 #### Design Concept: Visual Diversity
 *Enhance visual interest through varied location styles and decoration.*
 
 **Implementation Ideas:**
-- Create alternative wall decoration styles beyond the current blue walls
-- Develop varied interior decoration styles for different location types
-- Design themed decoration sets for different building types
-- Implement region/style-specific furniture and fixture variants
+- (Medium) Create alternative wall decoration styles beyond the current blue walls
+- (Low) Develop varied interior decoration styles for different location types, themed 
+  decoration sets for different building types, region/style-specific furniture and fixture variants
 
 #### Design Concept: Dynamic Environments
 *Add animation and interactive elements to environments.*
 
 **Implementation Ideas:**
-- Implement animation support for key interior and exterior elements
-- Create animated weather effects for outdoor areas
-- Add external decoration like trees, grass, and flowers
-- Develop navigational obstacles (fallen branches, overgrown bushes)
-- Implement day/night cycle effects on outdoor areas
-- Create brief non-lethal paranormal encounters in outdoor areas
+- (Low) Implement animation support for key interior and exterior elements
+- (Low) Create animated weather effects for outdoor areas
+- (Low) Add external decoration like trees, grass, and flowers
+- (Medium) Develop navigational obstacles (fallen branches, overgrown bushes)
+- (Out of Scope) Implement day/night cycle effects on outdoor areas
+- (High) Create brief non-lethal paranormal encounters in outdoor areas
   
 ### Objective: Stimulating Exploration
 
@@ -119,50 +128,49 @@ interesting features that would encourage thorough investigation.
 *Rooms that evolve and change based on ghost activity and player actions.*
 
 **Implementation Ideas:**
-- Implement time-based room state changes tied to ghost activity
-- Create history-based environmental reactions to player presence
-- Develop room "memory" system that tracks player and ghost interactions
-- Add visible deterioration effects based on haunting intensity
-- Implement atmosphere changes based on investigation progress
+- (High) Restoration Mechanic: Cleanse rooms with Salt or Sage, get rid of Miasma, 
+  prevent the ghost from using the room. Prevent Sanity Drain in the room.
+- (Medium) Colored Light Anomaly: Rooms can randomly spawn with a colored light anomaly (red, green, purple, etc.). This anomaly has negative consequences (hindering evidence gathering, potentially making the ghost harder to see or the repellent less effective). The player must find and interact with the light switch (or other relevant object) to reset the light to normal.
+- (Medium) Maintenance Tasks: Players can perform small, optional tasks in rooms to improve their condition. This could include things like closing curtains, turning off noisy appliances, fixing leaky faucets, etc. These tasks provide minor benefits, such as slowing sanity drain and improving equipment effectiveness.
 
 #### Design Concept: Environmental Storytelling
 *Environmental elements that reveal the haunting's history and ghost nature.*
 
 **Implementation Ideas:**
-- Create dynamic storytelling events triggered by player actions
-- Implement discoverable clues embedded in the environment
-- Add visual history markers that change based on ghost type
-- Develop room-specific reactions to ghost proximity
-- Create photo/document discovery system for backstory elements
+- (Medium) Discoverable Narrative Clues: interact and find pieces of backstory. 
+  These add to the mission score, discard random ghost, as well soothe the ghost.
+  Optional, but make the player's task easier.
+- (Medium) Dynamic Events: Room Light reveals something in the wall. Light glitches
+  when turned on. Sound cue (child giggle, whisper) when turning on a light.
+- (Medium) Fuse Box: Implement the Fuse Box mechanic.
 
 #### Design Concept: Dynamic Miasma
 *More visually compelling and reactive miasma behavior.*
 
 **Implementation Ideas:**
-- Implement pressure gradient system for miasma movement through doorways
-- Create unique miasma movement patterns for different ghost types
-- Add visual effects for miasma reacting to player equipment
-- Develop miasma density variations based on ghost activity
+- (Medium) Additional pressure gradient system for miasma so it has an extra tendendency to go outside the location.
+- (Medium) Strong Light makes Miasma slowly evaporate
+- (Medium) Miasma feels pressure against light, it moves away from it.
+- (High) Haunted objects are sources for Miasma
+- (Medium) Player and ghost moving make Miasma move
 
 #### Design Concept: Environmental Obstacles
 *Physical and supernatural barriers that affect navigation and exploration.*
 
 **Implementation Ideas:**
-- Implement locked door system with discoverable keys
-- Create unreliable lighting system with intermittent failures
-- Add blood/ectoplasm trails leading to ghost locations
-- Implement environmental hazards that affect player movement
-- Develop temporary barriers that can appear/disappear
+- (Medium) Implement locked door system with discoverable keys
+- (Out of Scope) Implement environmental hazards that affect player movement
+- (Out of Scope) Develop temporary barriers that can appear/disappear
 
 #### Design Concept: Interactive Objects
 *Environmental objects that can be manipulated by players and ghosts.*
 
 **Implementation Ideas:**
-- Implement interactive appliances (fridges, washing machines, showers)
-- Create electronic devices with ghost-responsive behaviors (TVs, speakers)
-- Add interactive bathroom fixtures (toilets, sinks)
-- Develop breakable objects (mirrors, windows) with ghost interaction
-- Implement furniture with moving parts (drawers, cabinets)
+- (High) Implement interactive appliances (fridges, washing machines, showers)
+- (High) Create electronic devices with ghost-responsive behaviors (TVs, speakers)
+- (Medium) Add interactive bathroom fixtures (toilets, sinks)
+- (Medium) Develop breakable objects (mirrors, windows) with ghost interaction
+- (Medium) Implement furniture with moving parts (drawers, cabinets)
 
 **Additional Notes:**
 - Consider how interactive objects could provide additional evidence
@@ -179,52 +187,50 @@ ghost behavior.
 *A more emotive, reactive, and intentional ghost presence.*
 
 **Implementation Ideas:**
-- Implement ghost mood system with distinct behavioral states
-- Create ghost personality types with unique interaction patterns
-- Develop ghost memory of player actions and reactions
-- Add ghost objectives that counter player goals
-- Implement adaptive difficulty based on player skill
+- (High) Implement ghost mood system with distinct behavioral states
+- (High) Create ghost personality types with unique interaction patterns
+- (Medium) Develop ghost memory of player actions and reactions
+- (Medium) Add ghost objectives that counter player goals
+- (Low) Implement adaptive difficulty based on player skill
 
 #### Design Concept: Varied Ghost Behaviors
 *Distinct movement patterns and event triggers for different ghost types.*
 
 **Implementation Ideas:**
-- Create ghost-type-specific movement patterns
-- Implement unique haunting manifestations per ghost type
-- Add special abilities for specific ghost categories
-- Develop ghost-specific reactions to equipment types
-- Create behavioral variants within ghost types for unpredictability
+- (High) Create ghost-type-specific movement patterns
+- (High) Implement unique haunting manifestations per ghost type
+- (High) Add special abilities for specific ghost categories
+- (High) Develop ghost-specific reactions to equipment types
+- (Medium) Create behavioral variants within ghost types for unpredictability
 
 #### Design Concept: Contextual Ghost Events
 *Ghost events tied to specific room contents and functions.*
 
 **Implementation Ideas:**
-- Create room-specific ghost interaction events and location-appropriate sound events based on ghost proximity
-- Implement furniture/object-specific haunting effects
-- Add location-appropriate sound events
-- Develop weather-responsive ghost behaviors
-- Create time-of-day specific ghost activities
-- Implement colored light anomalies requiring player intervention
+- (High) Create room-specific ghost interaction events and location-appropriate sound events based on ghost proximity. Add location-appropriate sound events
+- (Medium) Implement furniture/object-specific haunting effects
+- (Medium) Develop weather-responsive ghost behaviors
+- (Medium) Create time-of-day specific ghost activities
   
 #### Design Concept: Reactive Ghost AI
 *Ghost that responds meaningfully to player actions.*
 
 **Implementation Ideas:**
-- Implement noise sensitivity system for ghost reactions
-- Create light/dark preference behaviors for different ghosts
-- Add equipment-specific ghost responses
-- Develop escalating reactions to repeated player actions
-- Implement territorial behaviors when players manipulate objects
+- (High) Implement noise sensitivity system for ghost reactions
+- (Medium) Create light/dark preference behaviors for different ghosts
+- (High) Add equipment-specific ghost responses
+- (Medium) Develop escalating reactions to repeated player actions
+- (High) Implement territorial behaviors when players manipulate objects
 
 #### Design Concept: Near-Miss Encounters
 *Tense situations that create risk without guaranteed damage.*
 
 **Implementation Ideas:**
-- Create temporary door locking/jamming mechanics
-- Implement escape route blocking during events
-- Add sanity-draining near-miss encounters
-- Develop warning systems for impending threats
-- Create recovery periods after intense encounters
+- (Medium) Create temporary door locking/jamming mechanics
+- (Medium) Implement escape route blocking during events
+- (High) Add sanity-draining near-miss encounters
+- (Medium) Develop warning systems for impending threats
+- (Low) Create recovery periods after intense encounters
 
 **Additional Notes:**
 - Consider making the ghost visually distinct when searching but not hunting
@@ -240,31 +246,31 @@ lack strategic options for managing ghost encounters.
 *More ways for players to affect the environment and haunting.*
 
 **Implementation Ideas:**
-- Add object manipulation beyond basic switches and doors
-- Implement environmental modification capabilities
-- Create trap/deterrent placement options
-- Develop information-gathering interactions with furniture
-- Add strategic resource placement mechanics
+- (Medium) Add object manipulation beyond basic switches and doors
+- (Medium) Implement environmental modification capabilities
+- (Medium) Create trap/deterrent placement options
+- (High) Develop information-gathering interactions with furniture
+- (Medium) Add strategic resource placement mechanics
 
 #### Design Concept: Refined Hiding Mechanic
 *More strategic and rewarding hiding system.*
 
 **Implementation Ideas:**
-- Create clear feedback for successful hiding
-- Implement ghost searching behavior distinct from hunting
-- Add bonuses/rewards for successful hiding
-- Develop hiding quality metrics for different locations
-- Create ghost-type-specific hiding effectiveness
+- (Medium) Create clear feedback for successful hiding
+- (High) Implement ghost searching behavior distinct from hunting
+- (Medium) Add bonuses/rewards for successful hiding
+- (Medium) Develop hiding quality metrics for different locations
+- (Medium) Create ghost-type-specific hiding effectiveness
 
 #### Design Concept: Enhanced Support Items
 *More useful and interactive supplementary equipment.*
 
 **Implementation Ideas:**
-- Add visual feedback for quartz crystal activation
-- Implement room cleansing mechanics for sage
-- Create strategic uses for salt placement
-- Develop ghost confinement mechanics
-- Add equipment degradation under supernatural influences
+- (Medium) Add visual feedback for quartz crystal activation
+- (Medium) Implement room cleansing mechanics for sage
+- (Medium) Create strategic uses for salt placement
+- (Medium) Develop ghost confinement mechanics
+- (Medium) Add equipment degradation under supernatural influences
 
 **Additional Notes:**
 - Consider implementing expert techniques for ghost manipulation
@@ -279,18 +285,18 @@ missing opportunities to enhance atmosphere and provide useful gameplay cues.
 *Richer audio environment with meaningful gameplay impact.*
 
 **Implementation Ideas:**
-- Create surface-specific footstep sounds
-- Implement ambient sound systems for different room types
-- Add interaction sounds for all player actions
-- Develop state-based player sound effects (tired, hurt, etc.)
-- Create UI sound design for menus and truck interface
+- (Medium) Create surface-specific footstep sounds
+- (High) Implement ambient sound systems for different room types
+- (Medium) Add interaction sounds for all player actions
+- (Medium) Develop state-based player sound effects (tired, hurt, etc.)
+- (Medium) Create UI sound design for menus and truck interface
 
 #### Design Concept: Sound Visualization
 *Visual representation of sound propagation and effects.*
 
 **Implementation Ideas:**
-- Implement miasma movement reactions to sound to visualize it
-- Create ghost reactions visible when responding to sounds
+- (High) Implement miasma movement reactions to sound to visualize it
+- (Medium) Create ghost reactions visible when responding to sounds
 
 **Additional Notes:**
 - Consider spatial audio implementation
@@ -306,29 +312,29 @@ or functionality.
 *Expanded equipment functionality for more detailed investigation.*
 
 **Implementation Ideas:**
-- Implement improved data collection for existing gear
-- Add tracking of anomalous readings (hauntes objects)
-- Implement gear reliability affected by supernatural presence, including permanent/temporary breaking and degradation of support items
-- Add periodic evidence blackout periods during specific ghost events
+- (Medium) Implement improved data collection for existing gear
+- (Medium) Add tracking of anomalous readings (hauntes objects)
+- (Medium) Implement gear reliability affected by supernatural presence, including permanent/temporary breaking and degradation of support items
+- (Medium) Add periodic evidence blackout periods during specific ghost events
 
 #### Design Concept: Interactive Communication Tools
 *More engaging and informative spirit communication.*
 
 **Implementation Ideas:**
-- Implement limited range for Spirit Box functionality
-- Create question-answer system for Spirit Box
-- Add contextual responses based on location and ghost type
-- Develop alternative communication tools for different ghosts
-- Implement interference effects based on environmental conditions
+- (High) Implement limited range for Spirit Box functionality
+- (Medium) Create question-answer system for Spirit Box
+- (High) Add contextual responses based on location and ghost type
+- (Medium) Develop alternative communication tools for different ghosts
+- (Low) Implement interference effects based on environmental conditions
 
 #### Design Concept: Visualization Tools
 *Equipment that provides visual representation of invisible phenomena.*
 
 **Implementation Ideas:**
-- Create thermal vision mode for temperature visualization
-- Implement EMF field visualization system
-- Develop miasma density viewer with variations based on ghost activity
-- Create ghost activity heatmap functionality (Red Torch?)
+- (Medium) Create thermal vision mode for temperature visualization
+- (Medium) Implement EMF field visualization system
+- (Medium) Develop miasma density viewer with variations based on ghost activity
+- (Medium) Create ghost activity heatmap functionality (Red Torch?)
 
 **Additional Notes:**
 - Consider adding equipment malfunctions that provide clues
@@ -344,29 +350,29 @@ motivate continued play.
 *Activities outside the core mission structure.*
 
 **Implementation Ideas:**
-- Create map unlock progression system
-- Implement equipment tuning mechanics
-- Create mission preparation activities
+- (Medium) Create map unlock progression system
+- (Medium) Implement equipment tuning mechanics
+- (Medium) Create mission preparation activities
 
 #### Design Concept: Achievement System
 *Rewards for completing specific challenges and milestones.*
 
 **Implementation Ideas:**
-- Implement basic achievement system for new player guidance
-- Create advanced achievements for experienced players
-- Add achievement-based rewards and unlocks
-- Develop achievement tracking UI
-- Create achievement categories (exploration, combat, collection)
+- (High) Implement basic achievement system for new player guidance
+- (High) Create advanced achievements for experienced players
+- (High) Add achievement-based rewards and unlocks
+- (Medium) Develop achievement tracking UI
+- (Medium) Create achievement categories (exploration, combat, collection)
 
 #### Design Concept: Experience System
 *Persistent progression across multiple missions.*
 
 **Implementation Ideas:**
-- Create XP reward structure for various activities
-- Implement persistent XP storage system
-- Add highscore tracking per map
-- Develop level-up mechanics with meaningful rewards
-- Create XP-based unlocks for equipment and locations
+- (Medium) Create XP reward structure for various activities
+- (High) Implement persistent XP storage system
+- (High) Add highscore tracking per map
+- (High) Develop level-up mechanics with meaningful rewards
+- (High) Create XP-based unlocks for equipment and locations
 
 ---
 
