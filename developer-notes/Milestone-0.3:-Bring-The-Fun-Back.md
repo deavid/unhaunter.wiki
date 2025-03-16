@@ -313,7 +313,7 @@ or functionality.
 
 **Implementation Ideas:**
 - (Medium) Implement improved data collection for existing gear
-- (Medium) Add tracking of anomalous readings (hauntes objects)
+- (Medium) Add tracking of anomalous readings (haunted objects)
 - (Medium) Implement gear reliability affected by supernatural presence, including permanent/temporary breaking and degradation of support items
 - (Medium) Add periodic evidence blackout periods during specific ghost events
 

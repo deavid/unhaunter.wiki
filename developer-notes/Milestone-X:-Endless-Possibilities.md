@@ -14,3 +14,7 @@ re-scoped to a new milestone.
 
 ## Previously De-Scoped
 
+* Pathfinding - for the ghost and maybe other stuff?
+* Map display in the truck
+* Truck Activity measure
+* 
