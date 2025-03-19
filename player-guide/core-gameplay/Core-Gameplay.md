@@ -1,3 +1,5 @@
+# Core Gameplay
+
 The core gameplay of Unhaunter revolves around a cycle of investigation, deduction, and ultimately, expulsion of the ghost. This section outlines the main steps you'll follow in a typical mission.
 
 [IMG: investigation-cycle-diagram.png | A flowchart or diagram illustrating the steps below, with arrows showing the flow.  Could be a circular diagram to emphasize the cyclical nature.]
@@ -57,3 +59,13 @@ The core gameplay of Unhaunter revolves around a cycle of investigation, deducti
 *   **Iteration:** This cycle is iterative.  You might need to go back and forth between exploring, gathering evidence, and returning to the truck multiple times before you can successfully identify and expel the ghost.
 
 This is a general overview. The following pages will provide more detail on each of these steps.
+
+This section delves into the core mechanics of Unhaunter. For more details on specific gameplay elements, see:
+
+* [Electromagnetic Interference](Electromagnetic-Interference)
+* [Object Interaction](Object-Interaction)
+* [Room States](Room-States)
+* [Sound](Sound)
+* [Using the Journal](Using-the-Journal)
+* [Miasma](Miasma)
+* [Ghost Hunting](Ghost-Hunting)
