@@ -4,6 +4,10 @@
 
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* [Equipment](Equipment-Reference)
-* [Ghost Types](Ghost-Types)
+* [Equipment](Equipment)
+* [Ghosts](Ghosts)
+* [Core Gameplay](Core-Gameplay)
+* [Locations](Locations)
+* [Reference](Reference)
+* [Strategies](Strategies)
 
