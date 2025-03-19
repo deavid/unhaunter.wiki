@@ -1,6 +1,6 @@
 
 For Unhaunter, I have the following main objectives that I want to keep pushing
-towards:
+towards, these are the pillars of the game:
 
 ### Player Accessibility
 
