@@ -6,7 +6,7 @@ Unhaunter is a 2D isometric paranormal investigation game where you explore haun
 
 * [How to Play](Getting-Started)
 * [Equipment](Equipment-Reference)
-* [Ghost Types](Ghost-Types)
+* [Ghosts](Ghosts)
 
 ## Contact
 
