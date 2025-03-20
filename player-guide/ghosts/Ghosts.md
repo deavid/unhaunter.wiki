@@ -19,6 +19,8 @@ To discover the kind of ghost haunting an installation, and its history, you nee
 
 *   [Afrit](Afrit)
 *   [Ailill](Ailill)
+*   [Aswang](Aswang)
+*   [Baobhan Sith](BaobhanSith) 
 *   [Barghest](Barghest)
 *   [Bean Sidhe](Bean-Sidhe)
 *   [Boggart](Boggart)
@@ -29,7 +31,7 @@ To discover the kind of ghost haunting an installation, and its history, you nee
 *   [Caoilte](Caoilte)
 *   [Ceara](Ceara)
 *   [Curupira](Curupira)
-*   [Domovoi](Domovoi)
+*   [Domovoy](Domovoy)
 *   [Dullahan](Dullahan)
 *   [Dybbuk](Dybbuk)
 *   [Finvarra](Finvarra)
@@ -40,7 +42,7 @@ To discover the kind of ghost haunting an installation, and its history, you nee
 *   [Gray Man](Gray-Man)
 *   [Grey Lady](Grey-Lady)
 *   [Hobs Tally](Hobs-Tally)
-*   [Jorōgumo](Jorōgumo)
+*   [Jorōgumo](Jorogumo)
 *   [Kappa](Kappa)
 *   [La Llorona](La-Llorona)
 *   [Lady in White](Lady-in-White)
@@ -59,6 +61,5 @@ To discover the kind of ghost haunting an installation, and its history, you nee
 *   [Tsuchinoko](Tsuchinoko)
 *   [Widow](Widow)
 *   [Will O'Wisp](Will-O-Wisp)
-*   [Wisp](Wisp)
 
 
